@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mail for my Begum!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="envelope-screen">
+        <h1 class="elegant-text">You got mail!</h1>
+        <div class="envelope-container" onclick="openWebsite()">
+            <img src="image.png" alt="Envelope" id="envelope-img">
+            <p class="handwriting">Mail For Aayat</p>
+        </div>
+    </div>
+
+    <div id="main-website" class="hidden">
+        
+        <div id="homepage-view">
+            <section class="hero">
+                <div class="hero-frame">
+                    <img src="WhatsApp Image 2026-07-15 at 9.53.34 AM.jpeg" alt="Us" class="hero-bg">
+                    <span class="hero-tag elegant-text">22ND</span>
+                    <h1 class="elegant-text big-title">HAPPY BIRTHDAY,</h1>
+                    
+                </div>
+            </section>
+
+            <section class="love-letter">
+                <h2 class="elegant-text section-title">Letter for my Begum</h2>
+                
+                <div class="scrapbook-layout">
+                    <div class="polaroid-wrapper">
+                        <div class="tape"></div>
+                        <div class="polaroid left-tilt">
+                            <img src="WhatsApp Image 2026-07-15 at 9.29.46 PM.jpeg" alt="Memory">
+                        </div>
+                    </div>
+                    
+                    <div class="letter-paper">
+                        <p class="handwriting letter-text">My Desert,</p>
+                        <p class="handwriting letter-text">میں امید کرتا ہوں کہ آپ کا دن بہت اچھا گزرے گا، اور ہم چاہتے ہیں کہ آپ کا آنے والا وقت بھی اچھا ہو، اور اگر آپ میری بیگم بن جائیں تو یہ اور بھی شاندار ہو جائے گا۔</p>
+                        <p class="handwriting letter-text">میری آیات کو سالگرہ مبارک</p>
+                        <p class="handwriting letter-text">ہمارا مستقبل بہت خوبصورت ہوگا اگر ہماری شادی ہو جائے اور ہمارے پانچ بچے ہوں. لیکن کیا پتا آپ کے گھر والے آپ کا رشتہ کسی عمر رسیدہ شخص سے طے کر دیں، جو سرکاری ملازمت کرتا ہو تو کوئی بات نہیں، رشتہ تو اسی سے ہوگا لیکن اگر ہم آ گئے تو آپ ہمیشہ خوش رہیں گی، یہ مجھے معلوم ہے۔ly</p>
+                        <p class="handwriting letter-text" style="text-align: right; margin-top: 20px;">Forever yours,<br>Me ❤️</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="gifts-menu-section" class="gifts-menu">
+                <h2 class="elegant-text menu-title">Gifts Just For You</h2>
+                <div class="icons-container">
+                    <div class="icon-item" onclick="openTab('memories-section')">
+                        <img src="https://img.icons8.com/cotton/128/camera--v1.png" alt="Camera" class="menu-icon">
+                    </div>
+
+                    <div class="icon-item" onclick="openTab('cake-section')">
+                        <img src="https://img.icons8.com/cotton/128/birthday-cake--v2.png" alt="Cake" class="menu-icon">
+                    </div>
+
+                    <div class="icon-item" onclick="openTab('final-section')">
+                        <img src="Screenshot 2026-07-15 220143.png" alt="Letter" class="menu-icon">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section id="memories-section" class="memories-container tab-view">
+            <h2 class="elegant-text gallery-title">Our Sweetest Memories</h2>
+            <p class="handwriting gallery-subtitle">tap the vinyl to play our song</p>
+
+            <div class="gallery-wrapper">
+                <div class="polaroid-card tilt-left">
+                    <img src="WhatsApp Image 2026-07-15 at 10.05.17 PM.jpeg" alt="Memory 1">
+                </div>
+
+                <div class="vinyl-player-box">
+                    <div class="vinyl-wrapper" onclick="toggleMusic()">
+                        <div class="vinyl-disc" id="vinyl-disc">
+                            <div class="vinyl-center-hole"></div>
+                            <img src="WhatsApp Image 2026-07-15 at 9.29.46 PM (1).jpeg" alt="Song Cover" class="cover-art">
+                        </div>
+                    </div>
+                    <p class="song-title elegant-text">Best Part</p>
+                    <p class="artist-name handwriting">Mitski-ft. My LOve Mine All Mine</p>
+                    <audio id="bg-music" loop src="Mitski - My Love Mine All Mine.mp3"></audio>
+                </div>
+
+                <div class="polaroid-card tilt-right">
+                    <img src="WhatsApp Image 2026-07-15 at 9.29.45 PM.jpeg" alt="Memory 2">
+                    <p class="handwriting card-caption">forever & always with you x</p>
+                </div>
+            </div>
+
+            <div class="home-btn-container">
+                <div class="home-btn" onclick="goHome()">
+                    <img src="https://i.pinimg.com/736x/76/b3/87/76b3870c0b0c867ff64f96798fd239d7.jpg" alt="Home" class="home-icon">
+                </div>
+            </div>
+        </section>
+
+        <section id="cake-section" class="cake-container tab-view">
+            <h2 class="elegant-text cake-title">Make a Wish</h2>
+            <p class="handwriting cake-subtitle">tap the candle to blow it out!</p>
+            
+            <div class="cake-wrapper">
+                <div class="cake" onclick="blowCandle()">
+                    <div class="plate"></div>
+                    <div class="layer layer-bottom"></div>
+                    <div class="layer layer-middle"></div>
+                    <div class="layer layer-top"></div>
+                    <div class="candle">
+                        <div class="flame" id="candle-flame"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="wish-message" class="wish-message hidden">
+                <p class="handwriting wish-text">May all your sweetest dreams come true! ✨</p>
+            </div>
+
+            <div class="home-btn-container">
+                <div class="home-btn" onclick="goHome()">
+                    <img src="https://i.pinimg.com/736x/76/b3/87/76b3870c0b0c867ff64f96798fd239d7.jpg" alt="Home" class="home-icon">
+                </div>
+            </div>
+        </section>
+
+        <section id="final-section" class="final-container tab-view">
+            <h2 class="elegant-text final-title">A Little Surprise...</h2>
+            <p class="handwriting final-subtitle">tap the letter to open it</p>
+
+            <div class="envelope-box" onclick="openFinalEnvelope()">
+                <div class="interactive-envelope" id="final-envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-pocket"></div>
+                    <div class="letter-inside">
+                        <p class="handwriting final-letter-text">
+                            Happy birthday to my absolute favorite Begum! <br>I hope your day is as wild and carefree as you are, and that you get everything your heart desires, minus any stress.<br>I've been thinking about our future together, and I swear, planning our fake life and managing those five quintupletsis absolutely my faverioute part of our day. You just relax and leave the hard work to me; aap bus aram karey, and I'll handle everything, insha'Allah and ly.<br>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-btn-container">
+                <div class="home-btn" onclick="goHome()">
+                    <img src="https://i.pinimg.com/736x/76/b3/87/76b3870c0b0c867ff64f96798fd239d7.jpg" alt="Home" class="home-icon">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
